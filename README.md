@@ -12,8 +12,7 @@ Product search API and React UI built for the CodeWalnut Java Full Stack task in
 - **MongoDB Community Server** running locally on `mongodb://localhost:27017` (Windows service: `MongoDB`)
 - **Node.js 18+** and `npm`
 
-## Run & Verify
-
 ### 1. Verify MongoDB
 ```cmd
 sc query MongoDB
+
